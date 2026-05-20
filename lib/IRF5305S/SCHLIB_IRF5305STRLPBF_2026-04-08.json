@@ -1,0 +1,50 @@
+{
+  "head": {
+    "docType": "2",
+    "editorVersion": "6.5.51",
+    "c_para": {
+      "pre": "Q?",
+      "name": "IRF5305STRLPBF",
+      "package": "TO-263-2_L10.0-W9.1-P5.08-LS15.2-TL",
+      "Supplier": "LCSC",
+      "Manufacturer": "Infineon(英飞凌)",
+      "Manufacturer Part": "IRF5305STRLPBF",
+      "Supplier Part": "C41224",
+      "JLCPCB Part Class": "Extended Part"
+    },
+    "x": -10,
+    "y": 0,
+    "puuid": "f84df67bb65a467dae42f7038025abb3",
+    "uuid": "6aa04e9ef71e2e18c08b86c92c4452e3",
+    "utime": 1732274161,
+    "importFlag": 0,
+    "c_spiceCmd": null,
+    "hasIdFlag": true
+  },
+  "canvas": "CA~1000~1000~#FFFFFF~yes~#CCCCCC~5~1000~1000~line~5~pixel~5~-10~0",
+  "shape": [
+    "PG~0 0 -6 -2 -6 2~#880000~1~0~#880000~gge72~0",
+    "PG~10 2 13 -3 7 -3~#880000~1~0~#880000~gge73~0",
+    "PL~0 10 10 10 10 2~#880000~1~0~none~gge74~0",
+    "PL~0 -7 0 -10 10 -10 10 -3~#880000~1~0~none~gge75~0",
+    "PL~0 -7 -10 -7~#880000~1~0~none~gge76~0",
+    "PL~-10 0 0 0 0 10~#880000~1~0~none~gge77~0",
+    "PL~0 7 -10 7~#880000~1~0~none~gge78~0",
+    "PL~-12 -9 -12 9~#880000~1~0~none~gge79~0",
+    "PL~-10 -5 -10 -9~#880000~1~0~none~gge80~0",
+    "PL~-10 2 -10 -2~#880000~1~0~none~gge81~0",
+    "PL~-10 9 -10 5~#880000~1~0~none~gge82~0",
+    "PL~-20 0 -12 0~#880000~1~0~none~gge83~0",
+    "PL~13 2 12 2 8 2 7 2~#880000~1~0~none~gge84~0",
+    "P~show~0~4~0~-20~90~gge85~0^^0~-20^^M 0 -20 v 10~#880000^^0~3~-7~270~D~end~~~#0000FF^^0~-1~-11~270~4~start~~~#0000FF^^0~0~-13^^0~M -3 -10 L 0 -7 L 3 -10",
+    "P~show~0~1~-30~0~180~gge92~0^^-30~0^^M -30 0 h 10~#880000^^0~-17~3~0~G~start~~~#0000FF^^0~-21~-1~0~1~end~~~#0000FF^^0~-23~0^^0~M -20 3 L -17 0 L -20 -3",
+    "P~show~0~3~0~20~270~gge99~0^^0~20^^M 0 20 v -10~#880000^^0~3~7~270~S~start~~~#0000FF^^0~-1~11~270~3~end~~~#0000FF^^0~0~13^^0~M 3 10 L 0 7 L -3 10"
+  ],
+  "BBox": {
+    "x": -31,
+    "y": -21,
+    "width": 44,
+    "height": 42
+  },
+  "colors": {}
+}

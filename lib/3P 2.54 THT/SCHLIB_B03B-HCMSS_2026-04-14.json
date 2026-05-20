@@ -1,0 +1,42 @@
+{
+  "head": {
+    "docType": "2",
+    "editorVersion": "6.5.51",
+    "x": 400,
+    "y": 300,
+    "c_para": {
+      "pre": "U?",
+      "name": "B03B-HCMSS",
+      "package": "CONN-TH_3P-P2.54_JST_B03B-HCMSS",
+      "Contributor": "LCSC",
+      "Supplier": "LCSC",
+      "Supplier Part": "C594011",
+      "Manufacturer": "JST",
+      "Manufacturer Part": "B03B-HCMSS",
+      "JLCPCB Part Class": "Extended Part"
+    },
+    "uuid": "5317a1700d414d4da766c2e115118fec",
+    "utime": 1705546238,
+    "puuid": "262b1305c8594b99b522e9f5dec74bd1",
+    "importFlag": 0,
+    "c_spiceCmd": null,
+    "pre": "U?",
+    "name": "B03B-HCMSS",
+    "hasIdFlag": true
+  },
+  "canvas": "CA~1000~1000~#FFFFFF~yes~#CCCCCC~5~1000~1000~line~5~pixel~5~400~300",
+  "shape": [
+    "R~390~280~2~2~20~40~#880000~1~0~none~gge1~0~",
+    "E~395~285~1.5~1.5~#880000~1~0~#880000~gge2~0",
+    "P~show~0~1~380~290~180~gge5~0^^380~290^^M380,290h10~#880000^^1~393.7~294~0~1~start~~~#0000FF^^1~389.5~289~0~1~end~~~#0000FF^^0~387~290^^0~M 390 293 L 393 290 L 390 287",
+    "P~show~0~2~380~300~180~gge6~0^^380~300^^M380,300h10~#880000^^1~393.7~304~0~2~start~~~#0000FF^^1~389.5~299~0~2~end~~~#0000FF^^0~387~300^^0~M 390 303 L 393 300 L 390 297",
+    "P~show~0~3~380~310~180~gge7~0^^380~310^^M380,310h10~#880000^^1~393.7~314~0~3~start~~~#0000FF^^1~389.5~309~0~3~end~~~#0000FF^^0~387~310^^0~M 390 313 L 393 310 L 390 307"
+  ],
+  "BBox": {
+    "x": 379,
+    "y": 279.6,
+    "width": 31,
+    "height": 40.4
+  },
+  "colors": {}
+}

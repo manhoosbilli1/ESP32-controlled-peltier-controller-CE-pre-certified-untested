@@ -1,0 +1,39 @@
+{
+  "head": {
+    "docType": "2",
+    "editorVersion": "6.5.51",
+    "x": 400,
+    "y": 300,
+    "c_para": {
+      "pre": "U?",
+      "name": "B2P-VH-FB-B-(LF)(SN)",
+      "package": "CONN-TH_2P-P3.96_B2P-VH-FB-B-LF-SN",
+      "Contributor": "LCSC",
+      "Supplier": "LCSC",
+      "Supplier Part": "C158006",
+      "Manufacturer": "JST",
+      "Manufacturer Part": "B2P-VH-FB-B(LF)(SN)",
+      "JLCPCB Part Class": "Extended Part"
+    },
+    "uuid": "55c1de57fc694a0abfbd748cd7d8b1d9",
+    "puuid": "faaa81b539764111a744957ad881287f",
+    "importFlag": 0,
+    "c_spiceCmd": null,
+    "hasIdFlag": true,
+    "utime": 1729499401
+  },
+  "canvas": "CA~1000~1000~#FFFFFF~yes~#CCCCCC~10~1000~1000~line~10~pixel~5~400~300",
+  "shape": [
+    "R~390~290~2~2~40~30~#880000~1~0~none~gge3~0~",
+    "E~395~295~1.5~1.5~#880000~1~0~#880000~gge4~0",
+    "P~show~0~1~380~300~180~gge5~0^^380~300^^M 380 300 h 10~#880000^^1~393.7~304~0~1~start~~~#0000FF^^1~389.5~299~0~1~end~~~#0000FF^^0~387~300^^0~M 390 303 L 393 300 L 390 297",
+    "P~show~0~2~380~310~180~gge12~0^^380~310^^M 380 310 h 10~#880000^^1~393.7~314~0~2~start~~~#0000FF^^1~389.5~309~0~2~end~~~#0000FF^^0~387~310^^0~M 390 313 L 393 310 L 390 307"
+  ],
+  "BBox": {
+    "x": 379,
+    "y": 289.6,
+    "width": 51,
+    "height": 30.4
+  },
+  "colors": {}
+}

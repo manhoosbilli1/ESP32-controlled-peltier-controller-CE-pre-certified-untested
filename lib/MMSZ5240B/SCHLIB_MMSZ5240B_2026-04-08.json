@@ -1,0 +1,38 @@
+{
+  "head": {
+    "docType": "2",
+    "editorVersion": "6.5.51",
+    "c_para": {
+      "pre": "ZD?",
+      "name": "MMSZ5240B",
+      "package": "SOD-123_L2.8-W1.8-LS3.7-RD",
+      "Supplier": "LCSC",
+      "Manufacturer Part": "MMSZ5240B",
+      "Manufacturer": "CJ(江苏长电/长晶)",
+      "Supplier Part": "C21564",
+      "JLCPCB Part Class": "Extended Part"
+    },
+    "x": 0,
+    "y": 0,
+    "puuid": "60a676d313ae48718a81c380b73dfe4f",
+    "uuid": "f4b570993cc1c72cb8f43489dff082ef",
+    "utime": 1735206309,
+    "importFlag": 0,
+    "c_spiceCmd": null,
+    "hasIdFlag": true
+  },
+  "canvas": "CA~1000~1000~#FFFFFF~yes~#CCCCCC~5~1000~1000~line~5~pixel~5~0~0",
+  "shape": [
+    "P~show~0~2~20~0~0~gge27~0^^20~0^^M 20 0 h -15~#880000^^0~2~3~0~A~end~~~#0000FF^^0~11~-1~0~2~start~~~#0000FF^^0~8~0^^0~M 5 -3 L 2 0 L 5 3",
+    "P~show~0~1~-20~0~180~gge34~0^^-20~0^^M -20 0 h 15~#880000^^0~-2~3~0~K~start~~~#0000FF^^0~-11~-1~0~1~end~~~#0000FF^^0~-8~0^^0~M -5 3 L -2 0 L -5 -3",
+    "PL~-10 -9 -6 -5 -6 5 -2 9~#880000~1~0~none~gge41~0",
+    "PT~M 5 -6 L -5 0 L 5 7 Z ~#880000~1~0~#880000~gge42~0~"
+  ],
+  "BBox": {
+    "x": -21,
+    "y": -9,
+    "width": 42,
+    "height": 18
+  },
+  "colors": {}
+}
