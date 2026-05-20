@@ -1,0 +1,174 @@
+{
+  "metadata": {
+    "date": "2026-05-20T13:11:30",
+    "generator": "KiCad 10.0.1",
+    "project": "daanmem_esp32_board_FO2DABBFD842",
+    "board_name": "daanmem_esp32_board_FO2DABBFD842"
+  },
+  "board": {
+    "has_outline": true,
+    "width": "109.4950 mm",
+    "height": "61.1350 mm",
+    "area": "6693.118 mm²",
+    "front_component_density": "70.49",
+    "back_component_density": "4.43",
+    "front_copper_area": "2231.358 mm²",
+    "back_copper_area": "564.862 mm²",
+    "min_track_clearance": "0.2000 mm",
+    "min_track_width": "0.2000 mm",
+    "min_drill_diameter": "0.3000 mm",
+    "board_thickness": "1.6000 mm",
+    "front_footprint_area": "4718.127 mm²",
+    "back_footprint_area": "296.44 mm²",
+    "front_footprint_density": "70.49",
+    "back_footprint_density": "4.43"
+  },
+  "pads": {
+    "through_hole": 45,
+    "smd": 429,
+    "connector": 0,
+    "npth": 2,
+    "castellated": 0,
+    "press_fit": 0
+  },
+  "vias": {
+    "through": 140,
+    "blind": 0,
+    "buried": 0,
+    "micro": 0
+  },
+  "components": {
+    "tht": {
+      "front": 11,
+      "back": 0,
+      "total": 11
+    },
+    "smd": {
+      "front": 139,
+      "back": 0,
+      "total": 139
+    },
+    "unspecified": {
+      "front": 8,
+      "back": 27,
+      "total": 35
+    },
+    "total": {
+      "front": 158,
+      "back": 27,
+      "total": 185
+    }
+  },
+  "drill_holes": [
+    {
+      "count": 140,
+      "shape": "Round",
+      "x_size": "0.3000 mm",
+      "y_size": "0.3000 mm",
+      "plated": true,
+      "source": "Via",
+      "start_layer": "F.Cu",
+      "stop_layer": "B.Cu"
+    },
+    {
+      "count": 13,
+      "shape": "Round",
+      "x_size": "1.1989 mm",
+      "y_size": "1.1989 mm",
+      "plated": true,
+      "source": "Pad",
+      "start_layer": "F.Cu",
+      "stop_layer": "B.Cu"
+    },
+    {
+      "count": 12,
+      "shape": "Round",
+      "x_size": "1.1000 mm",
+      "y_size": "1.1000 mm",
+      "plated": true,
+      "source": "Pad",
+      "start_layer": "F.Cu",
+      "stop_layer": "B.Cu"
+    },
+    {
+      "count": 6,
+      "shape": "Round",
+      "x_size": "0.3000 mm",
+      "y_size": "0.3000 mm",
+      "plated": true,
+      "source": "Pad",
+      "start_layer": "F.Cu",
+      "stop_layer": "B.Cu"
+    },
+    {
+      "count": 4,
+      "shape": "Round",
+      "x_size": "0.8000 mm",
+      "y_size": "0.8000 mm",
+      "plated": true,
+      "source": "Pad",
+      "start_layer": "F.Cu",
+      "stop_layer": "B.Cu"
+    },
+    {
+      "count": 4,
+      "shape": "Round",
+      "x_size": "1.8000 mm",
+      "y_size": "1.8000 mm",
+      "plated": true,
+      "source": "Pad",
+      "start_layer": "F.Cu",
+      "stop_layer": "B.Cu"
+    },
+    {
+      "count": 2,
+      "shape": "Round",
+      "x_size": "2.2000 mm",
+      "y_size": "2.2000 mm",
+      "plated": false,
+      "source": "Pad",
+      "start_layer": "F.Cu",
+      "stop_layer": "B.Cu"
+    },
+    {
+      "count": 2,
+      "shape": "Round",
+      "x_size": "0.6500 mm",
+      "y_size": "0.6500 mm",
+      "plated": true,
+      "source": "Pad",
+      "start_layer": "F.Cu",
+      "stop_layer": "B.Cu"
+    },
+    {
+      "count": 2,
+      "shape": "Slot",
+      "x_size": "0.6000 mm",
+      "y_size": "1.7000 mm",
+      "plated": true,
+      "source": "Pad",
+      "start_layer": "F.Cu",
+      "stop_layer": "B.Cu"
+    },
+    {
+      "count": 1,
+      "shape": "Slot",
+      "x_size": "0.6000 mm",
+      "y_size": "1.4000 mm",
+      "plated": true,
+      "source": "Pad",
+      "start_layer": "F.Cu",
+      "stop_layer": "B.Cu"
+    },
+    {
+      "count": 1,
+      "shape": "Slot",
+      "x_size": "0.6000 mm",
+      "y_size": "1.4000 mm",
+      "plated": true,
+      "source": "Pad",
+      "start_layer": "F.Cu",
+      "stop_layer": "B.Cu"
+    }
+  ]
+}

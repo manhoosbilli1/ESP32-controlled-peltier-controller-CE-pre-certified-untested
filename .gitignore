@@ -1,0 +1,27 @@
+# KiCad
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_prl
+fp-info-cache
+~*.lck
+_autosave-*
+.history/
+
+# Python / tooling
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# kicad-happy / kidoc working dirs (kept locally, not pushed)
+reports/.venv/
+reports/output/
+reports/figures/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Editor
+.vscode/
