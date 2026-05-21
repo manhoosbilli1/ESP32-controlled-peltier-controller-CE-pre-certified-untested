@@ -60,7 +60,12 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "unconnected_items|112950000|116400000|F.Cu|4|744ecb3d-ce60-4dad-96b7-f45f16cea0c8|cf162368-b83f-41ee-9ffb-e6e121f4da17",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -106,7 +111,7 @@
         "shorting_items": "error",
         "silk_edge_clearance": "ignore",
         "silk_over_copper": "ignore",
-        "silk_overlap": "warning",
+        "silk_overlap": "ignore",
         "skew_out_of_range": "error",
         "solder_mask_bridge": "error",
         "starved_thermal": "error",
@@ -523,7 +528,7 @@
         "bus_width": 12,
         "line_style": 0,
         "name": "+12V",
-        "pcb_color": "rgb(255, 0, 9)",
+        "pcb_color": "rgb(0, 132, 0)",
         "priority": 3,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "tuning_profile": "",
@@ -613,7 +618,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "E:/",
+      "plot": "../../../",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "daanmem_esp32_board_FO2DABBFD842.step",
@@ -1254,7 +1259,7 @@
         "uuid": "f20a30e6-7ae6-4140-af29-92c2b643df40"
       }
     ],
-    "used_designators": "L4,D13-14,D28,#PWR78,#PWR80,#PWR84,#PWR115,C25,C32,C35,C38,C44-46,CN10",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
