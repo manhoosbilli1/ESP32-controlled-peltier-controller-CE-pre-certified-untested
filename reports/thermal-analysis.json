@@ -1,0 +1,297 @@
+{
+  "analyzer_type": "thermal",
+  "schema_version": "1.3.0",
+  "summary": {
+    "total_findings": 5,
+    "components_assessed": 2,
+    "active": 5,
+    "suppressed": 0,
+    "by_severity": {
+      "error": 0,
+      "warning": 1,
+      "info": 4
+    },
+    "thermal_score": 97,
+    "total_board_dissipation_w": 0.804,
+    "hottest_component": {
+      "ref": "U16",
+      "tj_estimated_c": 67.0
+    },
+    "components_analyzed": 2,
+    "components_above_85c": 0,
+    "components_above_tjmax": 0,
+    "ambient_c": 25.0
+  },
+  "findings": [
+    {
+      "category": "thermal_safety",
+      "severity": "info",
+      "rule_id": "TS-005",
+      "confidence": "heuristic",
+      "title": "U16 (AMS1117-5.0) Tj 67\u00b0C, margin 58\u00b0C",
+      "description": "ldo dissipates 0.700W in SOT-223 \u2014 within safe thermal limits.",
+      "components": [
+        "U16"
+      ],
+      "recommendation": "",
+      "detector": "analyze_thermal",
+      "summary": "U16 (AMS1117-5.0) Tj 67\u00b0C, margin 58\u00b0C",
+      "nets": [],
+      "pins": [],
+      "evidence_source": "datasheet",
+      "report_context": {
+        "section": "Thermal Safety",
+        "impact": "Component reliability",
+        "standard_ref": ""
+      },
+      "suppressed": false,
+      "suppression_reason": "",
+      "stages": [
+        "layout"
+      ]
+    },
+    {
+      "category": "thermal_safety",
+      "severity": "info",
+      "rule_id": "TS-005",
+      "confidence": "heuristic",
+      "title": "U3 (TPS62932) Tj 41\u00b0C, margin 84\u00b0C",
+      "description": "switching_reg dissipates 0.104W in unknown \u2014 within safe thermal limits.",
+      "components": [
+        "U3"
+      ],
+      "recommendation": "",
+      "detector": "analyze_thermal",
+      "summary": "U3 (TPS62932) Tj 41\u00b0C, margin 84\u00b0C",
+      "nets": [],
+      "pins": [],
+      "evidence_source": "heuristic_rule",
+      "report_context": {
+        "section": "Thermal Safety",
+        "impact": "Component reliability",
+        "standard_ref": ""
+      },
+      "suppressed": false,
+      "suppression_reason": "",
+      "stages": [
+        "layout"
+      ]
+    },
+    {
+      "category": "thermal_safety",
+      "severity": "warning",
+      "rule_id": "TS-004",
+      "confidence": "deterministic",
+      "title": "U16 (AMS1117-5.0) dissipates 0.70W with no thermal vias",
+      "description": "ldo in SOT-223 package dissipates 0.700W but no thermal pad vias were detected. Heat removal relies entirely on surface copper.",
+      "components": [
+        "U16"
+      ],
+      "recommendation": "Add thermal vias under the component's thermal pad or exposed pad. Minimum 5 vias for QFN, more for larger pads.",
+      "detector": "analyze_thermal",
+      "summary": "U16 (AMS1117-5.0) dissipates 0.70W with no thermal vias",
+      "nets": [],
+      "pins": [],
+      "evidence_source": "geometry",
+      "report_context": {
+        "section": "Thermal Safety",
+        "impact": "Component reliability",
+        "standard_ref": ""
+      },
+      "suppressed": false,
+      "suppression_reason": "",
+      "stages": [
+        "layout"
+      ]
+    },
+    {
+      "ref": "U16",
+      "value": "AMS1117-5.0",
+      "component_type": "ldo",
+      "pdiss_w": 0.7,
+      "pdiss_source": "(12.0V - 5.0V) \u00d7 0.1A",
+      "pdiss_confidence": "heuristic",
+      "package": "SOT-223",
+      "rtheta_ja_raw": 60.0,
+      "rtheta_ja_source": "package_table",
+      "pcb_correction": 1.0,
+      "pcb_correction_notes": [],
+      "rtheta_ja_effective": 60.0,
+      "ambient_c": 25.0,
+      "tj_estimated_c": 67.0,
+      "tj_max_c": 125.0,
+      "tj_max_source": "default_125",
+      "margin_c": 58.0,
+      "position": {
+        "x": 114.365,
+        "y": 112.727501
+      },
+      "detector": "analyze_thermal",
+      "rule_id": "TH-DET",
+      "category": "thermal",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "datasheet",
+      "summary": "Thermal: U16 Tj=67.0C (margin 58.0C)",
+      "description": "Component U16 in SOT-223 package: Tj=67.0C, margin 58.0C to Tj_max (125.0C).",
+      "components": [
+        "U16"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "Thermal",
+        "impact": "",
+        "standard_ref": ""
+      },
+      "stages": [
+        "layout"
+      ]
+    },
+    {
+      "ref": "U3",
+      "value": "TPS62932",
+      "component_type": "switching_reg",
+      "pdiss_w": 0.1039,
+      "pdiss_source": "2.454V \u00d7 0.240A \u00d7 (1/85% - 1)",
+      "pdiss_confidence": "heuristic",
+      "package": "unknown",
+      "rtheta_ja_raw": 150.0,
+      "rtheta_ja_source": "default",
+      "pcb_correction": 1.0,
+      "pcb_correction_notes": [],
+      "rtheta_ja_effective": 150.0,
+      "ambient_c": 25.0,
+      "tj_estimated_c": 40.6,
+      "tj_max_c": 125.0,
+      "tj_max_source": "default_125",
+      "margin_c": 84.4,
+      "position": {
+        "x": 120.5575,
+        "y": 90.905001
+      },
+      "detector": "analyze_thermal",
+      "rule_id": "TH-DET",
+      "category": "thermal",
+      "severity": "info",
+      "confidence": "heuristic",
+      "evidence_source": "heuristic_rule",
+      "summary": "Thermal: U3 Tj=40.6C (margin 84.4C)",
+      "description": "Component U3 in unknown package: Tj=40.6C, margin 84.4C to Tj_max (125.0C).",
+      "components": [
+        "U3"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "Thermal",
+        "impact": "",
+        "standard_ref": ""
+      },
+      "stages": [
+        "layout"
+      ]
+    }
+  ],
+  "elapsed_s": 0.0,
+  "missing_info": {
+    "default_rtheta_ja": [
+      "U3"
+    ],
+    "default_tj_max": [
+      "U16",
+      "U3"
+    ]
+  },
+  "trust_summary": {
+    "total_findings": 5,
+    "trust_level": "low",
+    "by_confidence": {
+      "deterministic": 2,
+      "heuristic": 3,
+      "datasheet-backed": 0
+    },
+    "by_evidence_source": {
+      "datasheet": 2,
+      "topology": 0,
+      "heuristic_rule": 2,
+      "symbol_footprint": 0,
+      "bom": 0,
+      "geometry": 1,
+      "api_lookup": 0
+    },
+    "provenance_coverage_pct": 0.0
+  },
+  "audience_summary": {
+    "designer": {
+      "total_findings": 5,
+      "by_severity": {
+        "error": 0,
+        "warning": 1,
+        "info": 4
+      },
+      "by_category": {
+        "thermal_safety": 3,
+        "thermal": 2
+      },
+      "top_issues": [
+        {
+          "category": "thermal_safety",
+          "severity": "warning",
+          "rule_id": "TS-004",
+          "confidence": "deterministic",
+          "title": "U16 (AMS1117-5.0) dissipates 0.70W with no thermal vias",
+          "description": "ldo in SOT-223 package dissipates 0.700W but no thermal pad vias were detected. Heat removal relies entirely on surface copper.",
+          "components": [
+            "U16"
+          ],
+          "recommendation": "Add thermal vias under the component's thermal pad or exposed pad. Minimum 5 vias for QFN, more for larger pads.",
+          "detector": "analyze_thermal",
+          "summary": "U16 (AMS1117-5.0) dissipates 0.70W with no thermal vias",
+          "nets": [],
+          "pins": [],
+          "evidence_source": "geometry",
+          "report_context": {
+            "section": "Thermal Safety",
+            "impact": "Component reliability",
+            "standard_ref": ""
+          },
+          "suppressed": false,
+          "suppression_reason": "",
+          "stages": [
+            "layout"
+          ]
+        }
+      ]
+    },
+    "reviewer": {
+      "total_findings": 1,
+      "by_category": {
+        "thermal_safety": 1
+      },
+      "top_issues": [
+        {
+          "rule_id": "TS-004",
+          "severity": "warning",
+          "summary": "U16 (AMS1117-5.0) dissipates 0.70W with no thermal vias",
+          "recommendation": "Add thermal vias under the component's thermal pad or exposed pad. Minimum 5 vias for QFN, more for larger pads.",
+          "category": "thermal_safety"
+        }
+      ]
+    },
+    "manager": {
+      "risk_level": "low",
+      "blocker_count": 0,
+      "warning_count": 1,
+      "stage_readiness": {
+        "schematic": "pass",
+        "layout": "needs_review",
+        "pre_fab": "pass",
+        "bring_up": "pass"
+      },
+      "one_liner": "1 warning across 1 category."
+    }
+  }
+}
