@@ -1,6 +1,6 @@
 # v5
 
-ESP32 board (daanmem v5 - Abdulrehman's attempt)
+ESP32-S3 controlled Peltier (TEC) cooler/heater driver board — buck-boost rail, MOSFET H-bridge/gate-driver Peltier stage, fan control, USB-C PD input. CE pre-certified (untested).
 
 ## At a Glance
 
@@ -65,9 +65,7 @@ Full PDF: [reports/schematic.pdf](reports/schematic.pdf)
 | D15,D16 | SS12 | Diode_SMD:D_SMA | 2 |  | [C22452](https://www.lcsc.com/product-detail/_C22452.html) |
 | D17 | ESD122DMYR | ESD122:X2SON-3_L1.3-W0.6-L | 1 | ESD122DMYR |  |
 | D28 | SS1040 | Diode_SMD:D_SMB | 1 |  | [C29781473](https://www.lcsc.com/product-detail/_C29781473.html) |
-| EN_TPS_JP1 | Jumper_2_Bridged | TestPoint:TestPoint_2Pads_Pitch2.54mm_Drill0.8mm | 1 |  |  |
 | F1 | PTC | Fuse:Fuse_2920_7451Metric | 1 |  | [C48392676](https://www.lcsc.com/product-detail/_C48392676.html) |
-| JP1 | Jumper_2_Open | TestPoint:TestPoint_2Pads_Pitch2.54mm_Drill0.8mm | 1 |  |  |
 | JP3 | Jumper_2_Bridged | Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm | 1 |  |  |
 | L1 | 470nH | Inductor_SMD:L_0402_1005Metric | 1 |  | [C5788770](https://www.lcsc.com/product-detail/_C5788770.html) |
 | L2 | TMPC0624H-6R8MG-D | inductor_6.8u:IND-SMD_L7.0-W6.6 | 1 |  | [C357230](https://www.lcsc.com/product-detail/_C357230.html) |
@@ -127,7 +125,7 @@ Full PDF: [reports/schematic.pdf](reports/schematic.pdf)
 | USB1 | TYPE-C 16P(073) | usbc_16p:USB-C-SMD_TYPE-C16PIN_C668624 | 1 |  | [C668624](https://www.lcsc.com/product-detail/_C668624.html) |
 | ZD1 | MMSZ5240B | PCBLIB_SOD-123_L2.8-W1.8-LS3.7-RD_2026-04-08:SOD-123_L2.8-W1.8-LS3.7-RD | 1 |  | [C21564](https://www.lcsc.com/product-detail/_C21564.html) |
 
-_39 of 86 line items don't have an LCSC code in the schematic - search [LCSC](https://www.lcsc.com/) or [JLC parts search](https://jlcsearch.tscircuit.com/) by MPN or footprint when sourcing._
+_37 of 84 line items don't have an LCSC code in the schematic - search [LCSC](https://www.lcsc.com/) or [JLC parts search](https://jlcsearch.tscircuit.com/) by MPN or footprint when sourcing._
 
 ## Files
 

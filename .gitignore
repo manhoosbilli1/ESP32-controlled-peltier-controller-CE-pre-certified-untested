@@ -7,6 +7,10 @@ fp-info-cache
 ~*.lck
 _autosave-*
 .history/
+.history_trim/
+
+# Blender backups
+*.blend1
 
 # Python / tooling
 .venv/

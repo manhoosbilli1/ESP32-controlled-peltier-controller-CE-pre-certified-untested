@@ -1,0 +1,47 @@
+** Drc report for daanmem_esp32_board_FO2DABBFD842.kicad_pcb **
+** Created on 2026-05-21T11:31:20 **
+** Report includes: Errors, Warnings **
+
+** Found 0 DRC violations **
+
+** Found 0 unconnected pads **
+
+** Found 6 Footprint errors **
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Do not populate' settings differ
+    Local override; warning
+    @(121.0250 mm, 79.6650 mm): Footprint EN_TPS_JP1
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ
+    Local override; warning
+    @(121.0250 mm, 79.6650 mm): Footprint EN_TPS_JP1
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Do not populate' settings differ
+    Local override; warning
+    @(118.5150 mm, 79.6650 mm): Footprint JP1
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ
+    Local override; warning
+    @(118.5150 mm, 79.6650 mm): Footprint JP1
+[missing_footprint]: Missing footprint JP4 (Jumper_3_Bridged12)
+    Local override; warning
+[missing_footprint]: Missing footprint JP5 (Jumper_3_Bridged12)
+    Local override; warning
+
+** Ignored checks **
+    - Clearance violation
+    - Hole clearance violation
+    - Annular width
+    - Footprint has no courtyard defined
+    - Footprint has malformed courtyard
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Silkscreen clearance
+    - Silkscreen clipped by solder mask
+    - Silkscreen clipped by board edge
+    - Text height out of range
+    - Text thickness out of range
+    - Padstack is questionable
+    - PTH inside courtyard
+    - NPTH inside courtyard
+    - Footprint component type doesn't match footprint pads
+    - Footprint doesn't match copy in library
+
+** End of Report **
