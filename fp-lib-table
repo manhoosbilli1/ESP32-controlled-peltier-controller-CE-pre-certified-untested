@@ -39,4 +39,5 @@
 	(lib (name "cmc") (type "KiCad") (uri "${PROJECT_3D}/cmc/cmc.pretty") (options "") (descr ""))
 	(lib (name "47uH_L") (type "KiCad") (uri "${PROJECT_3D}/47uH_L/47uH_L.pretty") (options "") (descr ""))
 	(lib (name "47uF_C") (type "KiCad") (uri "${PROJECT_3D}/47uF_C/47uF_C.pretty") (options "") (descr ""))
+	(lib (name "elec_10x10") (type "KiCad") (uri "${PROJECT_3D}/elec_10x10.pretty") (options "") (descr ""))
 )
